@@ -2,7 +2,7 @@
 marp: true
 paginate: true
 size: 16:9
-title: Lo Studio di Gemini Notebook
+title: Gemini Notebook
 style: |
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
   :root { --fg: #1a1a1a; --muted: #777; --accent: #2563eb; --line: #e5e5e5; --soft: #e6eeff; }
@@ -55,9 +55,9 @@ style: |
 <!-- _class: lead -->
 <!-- _paginate: false -->
 
-# Lo Studio di Gemini Notebook
+# Gemini Notebook
 
-<p class="muted">Dalle fonti agli artefatti</p>
+<p class="muted">Fonti, chat e Studio: dalle fonti agli artefatti</p>
 
 <p class="small muted">Grounding</p>
 
@@ -65,43 +65,74 @@ style: |
 
 ### Gemini Notebook
 
-## Fonti, chat, Studio
+## Un assistente che lavora sulle vostre fonti
 
-<div class="tre">
-<div>
-<h4>Fonti</h4>
-<ul>
-<li>Fino a 50: PDF, Drive, siti, YouTube, Libri di testo, testo copiato</li>
-<li>Le sceglie il docente</li>
-<li>Le risposte citano le fonti: è il <strong>grounding</strong></li>
-</ul>
-</div>
-<div>
-<h4>Chat</h4>
-<ul>
-<li>Domande sulle fonti</li>
-<li>Si configura: predefinita, guida all'apprendimento, personalizzata</li>
-<li>Dalla chat, con Canvas, nascono anche webapp: una timeline interattiva</li>
-</ul>
-</div>
-<div class="big">
-<h4>Studio: gli artefatti</h4>
-<ul>
-<li>Oggetti che restano nel notebook: si riaprono e si condividono</li>
-<li>Overview audio · Overview video · Presentazione · Mappa mentale</li>
-<li>Report · Flashcard · Quiz · Infografica</li>
-<li>Ogni artefatto dice da quali fonti e da quale prompt è nato</li>
-</ul>
-</div>
+<div class="passi">
+<div><b>1</b><p><strong>Fonti</strong><br>Le scegliete voi: documenti, siti, video. Fino a 50.</p></div>
+<div><b>2</b><p><strong>Chat</strong><br>Risponde a partire dalle fonti, e cita il punto da cui prende ogni affermazione.</p></div>
+<div><b>3</b><p><strong>Studio</strong><br>Dalle fonti produce artefatti: audio, video, mappe, flashcard, quiz.</p></div>
 </div>
 
-<div class="classroom"><b>In Classroom</b> il notebook si assegna come un compito. Gli studenti usano la chat e gli artefatti, ma non creano artefatti e non toccano le fonti. Il docente vede chi l'ha aperto, le date e le conversazioni: non il tempo passato.</div>
+<p class="small" style="margin-top:28px">Si chiamava <strong>NotebookLM</strong> fino al 16 luglio 2026: l'indirizzo notebooklm.google.com funziona ancora. Si usa con l'<strong>account della scuola</strong>.</p>
 
 <!--
 Fonti (30/11/2026): screenshot dell'interfaccia sul notebook "Storia dell'IA e del Machine Learning";
 support.google.com/gemininotebook/answer/16206563; support.google.com/edu/classroom/answer/16534159.
 Google chiama gli output "studio items" e, nella guida di Classroom, "studio artifacts".
 -->
+
+---
+
+### Le fonti
+
+<div class="cols">
+<div>
+
+- **Carica file**: PDF, immagini, documenti, audio.
+- **Siti web** e video di **YouTube**, con il link.
+- **Drive**, **Play Libri**, **Libri di testo**, **testo copiato**.
+- **Cerca sul web**: il notebook propone fonti, e voi scegliete quali tenere.
+
+<p class="small muted">Fino a 50 fonti per notebook.</p>
+
+</div>
+<div class="sc"><img class="shot" src="img/aggiungi-fonti.png"></div>
+</div>
+
+---
+
+### La chat e il grounding
+
+- Risponde **a partire dalle fonti** e mette un **numero di citazione** accanto a ogni affermazione: cliccandolo si vede il passaggio.
+- Se una cosa nelle fonti non c'è, lo deve dire. È la differenza con la chat di Gemini, che risponde anche con quello che sa già.
+- La chat legge le fonti per intero finché stanno nella sua finestra di contesto: **1 milione di token**.
+
+<div class="prompt" style="margin-top:16px"><b>La prova, sul notebook di storia dell'IA</b>
+Chi ha vinto i Mondiali di calcio del 2006?</div>
+
+<p class="small muted">Fonte sul milione di token: blog.google, "Chat in NotebookLM", 29 ottobre 2025.</p>
+
+---
+
+### Configurare il notebook
+
+<div class="cols">
+<div>
+
+Dal menu in alto (i tre puntini):
+- **Configura la chat**: predefinita, **guida all'apprendimento**, personalizzata; e la lunghezza delle risposte;
+- **Personalizza il notebook**, **Copia notebook**;
+- **Dati e analisi**: compaiono quando il notebook è condiviso con almeno 4 persone. Lo vediamo dal vivo.
+
+</div>
+<div class="sc m"><img class="shot" src="img/notebook-menu.png"></div>
+</div>
+
+---
+
+### Configura la chat
+
+<div class="sc"><img class="shot" src="img/notebook-configura-chat.png" style="max-height:500px"></div>
 
 ---
 
@@ -233,25 +264,3 @@ Genera una timeline interattiva che parta da Turing, passi per Dartmouth e arriv
 | **Infografica** | la linea del tempo da appendere in classe |
 
 <p class="small muted">Tutti si controllano sulle fonti prima di darli agli studenti: testi e date nelle immagini possono essere sbagliati.</p>
-
----
-
-### Configurare il notebook
-
-<div class="cols">
-<div>
-
-Dal menu in alto (i tre puntini):
-- **Configura la chat**: predefinita, **guida all'apprendimento**, personalizzata; e la lunghezza delle risposte;
-- **Personalizza il notebook**, **Copia notebook**;
-- **Dati e analisi**: compaiono quando il notebook è condiviso con almeno 4 persone. Lo vediamo dal vivo.
-
-</div>
-<div class="sc m"><img class="shot" src="img/notebook-menu.png"></div>
-</div>
-
----
-
-### Configura la chat
-
-<div class="sc"><img class="shot" src="img/notebook-configura-chat.png" style="max-height:500px"></div>

@@ -63,7 +63,7 @@ style: |
 
 ### Prima di cominciare
 
-<p>Fonti, chat, Studio e i nove artefatti: <a href="notebook-studio.html">Lo Studio di Gemini Notebook</a>.</p>
+<p>Fonti, chat, Studio e gli artefatti: <a href="notebook-studio.html">Gemini Notebook</a>.</p>
 
 ---
 
