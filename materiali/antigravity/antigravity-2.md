@@ -421,7 +421,35 @@ Salva lo script finale in questa cartella.
 <div class="sc"><img src="img/apps-script-codice.png"></div>
 </div>
 
-<p class="note">Lo script è sempre lo stesso: cambiano solo <code>CONFIG</code> e <code>DOMANDE</code>, scritte dall'agente.</p>
+<p class="note">Nello script ci sono solo <code>CONFIG</code> e <code>DOMANDE</code>, scritte dall'agente, e una funzione di tre righe: il motore è della scuola.</p>
+
+---
+
+### Il motore della scuola
+
+<div class="cols">
+<div>
+
+- Il codice che crea il Modulo lo pubblica **la scuola**, una volta: la libreria **MotoreScuola**.
+- Voi incollate solo i **vostri dati**.
+- Se il motore va corretto, lo corregge la scuola e vale per tutti.
+
+</div>
+<div>
+
+Una volta per progetto:
+1. Accanto a **Librerie**: **+**.
+2. L'ID della libreria della scuola → **Cerca**.
+3. Ultima versione, identificatore `MotoreScuola` → **Aggiungi**.
+
+</div>
+</div>
+
+<div class="warn"><code>MotoreScuola is not defined</code>? La libreria non è nel progetto: rifate questi tre passi.</div>
+
+<!--
+Per il formatore: l'ID è in Impostazioni progetto dello script della scuola (materiali/verifiche-form/libreria/MotoreScuola.gs, pubblicato come libreria e condiviso in lettura con il dominio).
+-->
 
 ---
 
